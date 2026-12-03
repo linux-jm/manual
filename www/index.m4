@@ -37,6 +37,17 @@ JM プロジェクトは、主に Linux 関連のマニュアルページの日�
 <H2><A NAME="WHATSNEW">新着情報</A></H2>
 <UL>
 
+<LI>_LINK(INDEX/ldp.html#LDP_man-pages, LDP_man-pages の、時間関係コマンドやライブラリ等の翻訳)を更新/追\\
+加しました。詳しくは同梱の Changelog を参照してください。
+<SMALL>(2026/12/03)</SMALL>
+<DL>
+  <DT>変更分</DT>
+    <DD>clock_nanosleep.2,gettimeofday.2,adjtimex.2,times.2,clock_getres.2</DD>
+    <DD>clock_getcpuclockid.3,difftime.3,strftime.3,strptime.3,tzset.3,ctime.3,ntp_gettime.3</DD>
+  <DT>追加分</DT>
+    <DD>TIMEVAL_TO_TIMESPEC.3,timespec_get.3</DD>
+</DL>
+</BR>
 <LI>_LINK(INDEX/misc.html#wsdd, wsdd 0.9 の翻訳)を追加しました。
 <SMALL>(2026/11/03)</SMALL>
 
