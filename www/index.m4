@@ -37,6 +37,13 @@ JM プロジェクトは、主に Linux 関連のマニュアルページの日�
 <H2><A NAME="WHATSNEW">新着情報</A></H2>
 <UL>
 
+<LI>_LINK(INDEX/ldp.html#LDP_man-pages, LDP_man-pages の、rpcライブラリ等の翻訳)を更新/追加しました。詳しくは同梱の Changelog を参照してください。
+<SMALL>(2026/12/08)</SMALL>
+<DL>
+  <DT>変更分</DT>
+    <DD>getrpcent.3,getrpcent_r.3,getrpcport.3,key_setsecret.3,rpc.3,rpc.5,rtime.3,xdr.3</DD>
+</DL>
+
 <LI>_LINK(INDEX/ldp.html#LDP_man-pages, LDP_man-pages の、utmpやsearchライブラリ等の翻訳)を更新/追加しました。詳しくは同梱の Changelog を参照してください。
 <SMALL>(2026/12/08)</SMALL>
 <DL>
